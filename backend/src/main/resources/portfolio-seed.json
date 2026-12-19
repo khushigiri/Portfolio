@@ -1,0 +1,332 @@
+{
+  "profile": {
+    "name": "Khushi",
+    "title": "Software Engineer",
+    "role": "Assistant System Engineer Trainee",
+    "company": "Tata Consultancy Services",
+    "location": "Bengaluru, India",
+    "headline": "Building thoughtful software, from interface to infrastructure.",
+    "summary": "I'm an Information Technology graduate and software engineer at Tata Consultancy Services, with a foundation in full-stack web development and a growing focus on Java, cloud-native engineering, and reliable backend systems.",
+    "about": "I enjoy turning ideas into usable applications and understanding what happens behind the interface. My experience spans frontend development, APIs, databases, and software engineering fundamentals. I'm currently deepening my knowledge of Spring Boot, Angular, Docker, and Kubernetes as I grow into a well-rounded engineer.",
+    "email": "",
+    "github": "",
+    "linkedin": "",
+    "resume": ""
+  },
+  "experience": [
+    {
+      "company": "Tata Consultancy Services",
+      "initials": "TCS",
+      "role": "Assistant System Engineer Trainee",
+      "period": "Nov 2026 \u2013 Present",
+      "description": "Developing enterprise engineering skills through training in Java, modern web frameworks, relational databases, DevOps, and Agile practices.",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "Angular",
+        "Agile"
+      ]
+    },
+    {
+      "company": "Sparrow Softech",
+      "initials": "SS",
+      "role": "Frontend Development Intern",
+      "period": "May 2025 \u2013 Jul 2025",
+      "description": "Gained practical experience building frontend applications and working on web development projects.",
+      "tags": [
+        "Frontend",
+        "Web Development"
+      ]
+    },
+    {
+      "company": "DevTown",
+      "initials": "DT",
+      "role": "Full Stack Development Intern",
+      "period": "Jun 2024 \u2013 Aug 2024",
+      "description": "Built experience across web application development and full-stack engineering concepts.",
+      "tags": [
+        "Full Stack",
+        "Web Development"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "items": [
+        {
+          "name": "Java",
+          "state": "Core"
+        },
+        {
+          "name": "JavaScript",
+          "state": "Core"
+        },
+        {
+          "name": "Python",
+          "state": "Familiar"
+        }
+      ]
+    },
+    {
+      "name": "Frontend",
+      "items": [
+        {
+          "name": "React",
+          "state": "Core"
+        },
+        {
+          "name": "Angular",
+          "state": "Learning"
+        },
+        {
+          "name": "HTML & CSS",
+          "state": "Core"
+        },
+        {
+          "name": "Tailwind CSS",
+          "state": "Familiar"
+        },
+        {
+          "name": "Bootstrap",
+          "state": "Familiar"
+        }
+      ]
+    },
+    {
+      "name": "Backend",
+      "items": [
+        {
+          "name": "Spring Boot",
+          "state": "Learning"
+        },
+        {
+          "name": "Node.js",
+          "state": "Familiar"
+        },
+        {
+          "name": "Express.js",
+          "state": "Familiar"
+        },
+        {
+          "name": "REST APIs",
+          "state": "Core"
+        }
+      ]
+    },
+    {
+      "name": "Data",
+      "items": [
+        {
+          "name": "PostgreSQL",
+          "state": "Learning"
+        },
+        {
+          "name": "MySQL",
+          "state": "Familiar"
+        },
+        {
+          "name": "MongoDB",
+          "state": "Familiar"
+        }
+      ]
+    },
+    {
+      "name": "DevOps & Tools",
+      "items": [
+        {
+          "name": "Docker",
+          "state": "Learning"
+        },
+        {
+          "name": "Kubernetes",
+          "state": "Learning"
+        },
+        {
+          "name": "Git & GitHub",
+          "state": "Core"
+        },
+        {
+          "name": "Postman",
+          "state": "Familiar"
+        }
+      ]
+    },
+    {
+      "name": "Engineering Fundamentals",
+      "items": [
+        {
+          "name": "OOP",
+          "state": "Core"
+        },
+        {
+          "name": "DSA",
+          "state": "Core"
+        },
+        {
+          "name": "DBMS",
+          "state": "Core"
+        },
+        {
+          "name": "Operating Systems",
+          "state": "Familiar"
+        },
+        {
+          "name": "Computer Networks",
+          "state": "Familiar"
+        },
+        {
+          "name": "Agile & Scrum",
+          "state": "Learning"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "portfolio",
+      "title": "Developer Portfolio",
+      "category": "Full Stack",
+      "status": "In development",
+      "description": "A maintainable, database-driven engineering portfolio with a separate administrative workspace.",
+      "tags": [
+        "React",
+        "Angular",
+        "Java 17",
+        "Spring Boot",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes"
+      ],
+      "featured": true,
+      "accent": "violet",
+      "detail": "This portfolio is itself an engineering project. The architecture separates a public React application, an Angular content management interface, a Spring Boot REST API and PostgreSQL persistence. Containerization and Kubernetes manifests support the deployment workflow.",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "id": "robust-glass",
+      "title": "Robust Glass Website",
+      "category": "Frontend",
+      "status": "Project",
+      "description": "A real-world website developed for a glass business.",
+      "tags": [
+        "Web Development",
+        "Frontend"
+      ],
+      "featured": true,
+      "accent": "mint",
+      "detail": "A website development project focused on presenting business information through a usable web interface. Further technical details, screenshots, and project links can be added after verification.",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "id": "task-management",
+      "title": "Task Management Dashboard",
+      "category": "Full Stack",
+      "status": "Project",
+      "description": "An application centered on organizing and managing tasks through a dashboard.",
+      "tags": [
+        "Full Stack",
+        "Dashboard"
+      ],
+      "featured": true,
+      "accent": "amber",
+      "detail": "A task management project exploring how tasks can be presented and organized in an application. Detailed architecture, features, and source links are pending verification.",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "id": "book-api",
+      "title": "Book Record Management API",
+      "category": "Backend",
+      "status": "Project",
+      "description": "A backend project for managing book records through an application programming interface.",
+      "tags": [
+        "Backend",
+        "API"
+      ],
+      "featured": true,
+      "accent": "blue",
+      "detail": "A book record management API project. Implementation details, endpoints, and repository links can be added once confirmed.",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "id": "retail-segmentation",
+      "title": "Retail Customer Segmentation",
+      "category": "Data",
+      "status": "Academic project",
+      "description": "Exploring customer segmentation using retail data.",
+      "tags": [
+        "Python",
+        "Machine Learning"
+      ],
+      "featured": false,
+      "accent": "mint",
+      "detail": "An academic data project exploring segmentation of retail customers. Dataset, methodology, and results will be added only after verification.",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "id": "salesforce",
+      "title": "Salesforce Mini Project",
+      "category": "Other",
+      "status": "Academic project",
+      "description": "A mini project completed as part of academic learning.",
+      "tags": [
+        "Salesforce"
+      ],
+      "featured": false,
+      "accent": "blue",
+      "detail": "Academic project details are pending verification.",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "id": "cinema-front",
+      "title": "Cinema Ticketing Frontend",
+      "category": "Frontend",
+      "status": "Practice project",
+      "description": "A frontend practice project exploring movie ticket browsing.",
+      "tags": [
+        "Frontend",
+        "Web Development"
+      ],
+      "featured": false,
+      "accent": "amber",
+      "detail": "A practice project inspired by cinema ticket booking workflows. Add verified implementation details and original screenshots when available.",
+      "repo": "",
+      "demo": ""
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech \u2014 Information Technology",
+      "institution": "Aditya University",
+      "period": "Graduated 2026"
+    }
+  ],
+  "certifications": [],
+  "achievements": [
+    "Secured offers from Tata Consultancy Services and Infosys.",
+    "Completed full-stack and frontend development internships."
+  ],
+  "articles": [
+    {
+      "title": "From Docker containers to Kubernetes deployments",
+      "topic": "DevOps",
+      "status": "Planned"
+    },
+    {
+      "title": "Designing REST APIs with Spring Boot",
+      "topic": "Backend",
+      "status": "Planned"
+    },
+    {
+      "title": "Angular and React: different tools, different responsibilities",
+      "topic": "Frontend",
+      "status": "Planned"
+    }
+  ]
+}

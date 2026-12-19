@@ -1,0 +1,459 @@
+{
+  "profile": {
+    "name": "Khushi",
+    "title": "Software Engineer",
+    "role": "Assistant System Engineer Trainee",
+    "company": "Tata Consultancy Services",
+    "location": "Bengaluru, India",
+    "headline": "Building reliable software applications with an interest in intelligent, data-driven solutions.",
+    "summary": "I am an Information Technology graduate and Software Engineer at Tata Consultancy Services, with a foundation in full-stack development and practical experience in machine learning and data analysis.",
+    "about": "My interests span software development, backend engineering, cloud-native technologies and machine learning. I enjoy building user-centric applications, solving technical problems and exploring how data-driven approaches can enhance software solutions. Currently, I am strengthening my expertise in Java, Spring Boot, Angular, Docker and Kubernetes.",
+    "email": "02khushi.giri@gmail.com",
+    "github": "https://github.com/khushigiri",
+    "linkedin": "https://www.linkedin.com/in/khushi-giri-487459255/",
+    "leetcode": "https://leetcode.com/u/khushigiri/",
+    "resume": ""
+},
+  "experience": [
+    {
+      "company": "Tata Consultancy Services",
+      "initials": "TCS",
+      "role": "Assistant System Engineer Trainee",
+      "period": "Nov 2026 \u2013 Present",
+      "description": "Developing enterprise engineering skills through training in Java, modern web frameworks, relational databases, DevOps, and Agile practices.",
+      "tags": [
+        "Java",
+        "Spring Boot",
+        "Angular",
+        "Agile"
+      ]
+    },
+    {
+    "company": "Prodigy Infotech",
+    "initials": "PI",
+    "role": "Machine Learning Intern",
+    "period": "Dec 2025 \u2013 May 2026",
+    "description": "Worked on machine learning applications involving data preprocessing, feature engineering, model development, evaluation and interactive dashboards to generate data-driven insights.",
+    "tags": [
+        "Python",
+        "Machine Learning",
+        "Scikit-learn",
+        "Pandas",
+        "Streamlit"
+    ]
+},
+    {
+      "company": "Sparrow Softech",
+      "initials": "SS",
+      "role": "Frontend Development Intern",
+      "period": "May 2025 \u2013 Jul 2025",
+      "description": "Gained practical experience building frontend applications and working on web development projects.",
+      "tags": [
+        "Frontend",
+        "Web Development"
+      ]
+    },
+    {
+      "company": "DevTown",
+      "initials": "DT",
+      "role": "Full Stack Development Intern",
+      "period": "Jun 2024 \u2013 Aug 2024",
+      "description": "Built experience across web application development and full-stack engineering concepts.",
+      "tags": [
+        "Full Stack",
+        "Web Development"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Languages",
+      "items": [
+        {
+          "name": "Java",
+          "state": "Core"
+        },
+        {
+          "name": "JavaScript",
+          "state": "Core"
+        },
+        {
+          "name": "Python",
+          "state": "Familiar"
+        }
+      ]
+    },
+    {
+      "name": "Frontend",
+      "items": [
+        {
+          "name": "React",
+          "state": "Core"
+        },
+        {
+          "name": "Angular",
+          "state": "Learning"
+        },
+        {
+          "name": "HTML & CSS",
+          "state": "Core"
+        },
+        {
+          "name": "Tailwind CSS",
+          "state": "Familiar"
+        },
+        {
+          "name": "Bootstrap",
+          "state": "Familiar"
+        }
+      ]
+    },
+    {
+      "name": "Backend",
+      "items": [
+        {
+          "name": "Spring Boot",
+          "state": "Learning"
+        },
+        {
+          "name": "Node.js",
+          "state": "Familiar"
+        },
+        {
+          "name": "Express.js",
+          "state": "Familiar"
+        },
+        {
+          "name": "REST APIs",
+          "state": "Core"
+        }
+      ]
+    },
+    {
+      "name": "Data",
+      "items": [
+        {
+          "name": "PostgreSQL",
+          "state": "Learning"
+        },
+        {
+          "name": "MySQL",
+          "state": "Familiar"
+        },
+        {
+          "name": "MongoDB",
+          "state": "Familiar"
+        }
+      ]
+    },
+    {
+    "name": "Machine Learning",
+    "items": [
+        {
+            "name": "Supervised Learning",
+            "state": "Familiar"
+        },
+        {
+            "name": "Logistic Regression",
+            "state": "Familiar"
+        },
+        {
+            "name": "Random Forest",
+            "state": "Familiar"
+        },
+        {
+            "name": "K-Means Clustering",
+            "state": "Familiar"
+        },
+        {
+            "name": "PCA",
+            "state": "Familiar"
+        },
+        {
+            "name": "Model Evaluation",
+            "state": "Familiar"
+        }
+    ]
+},
+{
+    "name": "Data Science & Libraries",
+    "items": [
+        {
+            "name": "Scikit-learn",
+            "state": "Familiar"
+        },
+        {
+            "name": "Pandas",
+            "state": "Familiar"
+        },
+        {
+            "name": "NumPy",
+            "state": "Familiar"
+        },
+        {
+            "name": "Streamlit",
+            "state": "Familiar"
+        },
+        {
+            "name": "Plotly",
+            "state": "Familiar"
+        },
+        {
+            "name": "Joblib",
+            "state": "Familiar"
+        },
+        {
+            "name": "Data Preprocessing",
+            "state": "Familiar"
+        },
+        {
+            "name": "Feature Engineering",
+            "state": "Familiar"
+        },
+        {
+            "name": "Exploratory Data Analysis",
+            "state": "Familiar"
+        }
+    ]
+},
+    {
+      "name": "DevOps & Tools",
+      "items": [
+        {
+          "name": "Docker",
+          "state": "Learning"
+        },
+        {
+          "name": "Kubernetes",
+          "state": "Learning"
+        },
+        {
+          "name": "Git & GitHub",
+          "state": "Core"
+        },
+        {
+          "name": "Postman",
+          "state": "Familiar"
+        }
+      ]
+    },
+    {
+      "name": "Engineering Fundamentals",
+      "items": [
+        {
+          "name": "OOP",
+          "state": "Core"
+        },
+        {
+          "name": "DSA",
+          "state": "Core"
+        },
+        {
+          "name": "DBMS",
+          "state": "Core"
+        },
+        {
+          "name": "Operating Systems",
+          "state": "Familiar"
+        },
+        {
+          "name": "Computer Networks",
+          "state": "Familiar"
+        },
+        {
+          "name": "Agile & Scrum",
+          "state": "Learning"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "portfolio",
+      "title": "Developer Portfolio",
+      "category": "Full Stack",
+      "status": "In development",
+      "description": "A maintainable, database-driven engineering portfolio with a separate administrative workspace.",
+      "tags": [
+        "React",
+        "Angular",
+        "Java 17",
+        "Spring Boot",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes"
+      ],
+      "featured": true,
+      "accent": "violet",
+      "detail": "This portfolio is itself an engineering project. The architecture separates a public React application, an Angular content management interface, a Spring Boot REST API and PostgreSQL persistence. Containerization and Kubernetes manifests support the deployment workflow.",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "id": "robust-glass",
+      "title": "Robust Glass Website",
+      "category": "Frontend",
+      "status": "Project",
+      "description": "A real-world website developed for a glass business.",
+      "tags": [
+        "Web Development",
+        "Frontend"
+      ],
+      "featured": true,
+      "accent": "mint",
+      "detail": "A website development project focused on presenting business information through a usable web interface. Further technical details, screenshots, and project links can be added after verification.",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "id": "task-management",
+      "title": "Task Management Dashboard",
+      "category": "Full Stack",
+      "status": "Project",
+      "description": "An application centered on organizing and managing tasks through a dashboard.",
+      "tags": [
+        "Full Stack",
+        "Dashboard"
+      ],
+      "featured": true,
+      "accent": "amber",
+      "detail": "A task management project exploring how tasks can be presented and organized in an application. Detailed architecture, features, and source links are pending verification.",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "id": "book-api",
+      "title": "Book Record Management API",
+      "category": "Backend",
+      "status": "Project",
+      "description": "A backend project for managing book records through an application programming interface.",
+      "tags": [
+        "Backend",
+        "API"
+      ],
+      "featured": true,
+      "accent": "blue",
+      "detail": "A book record management API project. Implementation details, endpoints, and repository links can be added once confirmed.",
+      "repo": "",
+      "demo": ""
+    },
+    {
+    "id": "retail-segmentation",
+    "title": "Retail Customer Segmentation Dashboard",
+    "category": "Machine Learning",
+    "status": "Completed",
+    "description": "An interactive analytics dashboard that segments retail customers based on their purchasing behaviour using machine learning.",
+    "tags": [
+        "Python",
+        "Streamlit",
+        "Scikit-learn",
+        "Pandas",
+        "NumPy",
+        "Plotly"
+    ],
+    "featured": true,
+    "accent": "mint",
+    "detail": "Implemented K-Means clustering with data preprocessing, feature scaling, Elbow Method and Silhouette Score evaluation. Used Principal Component Analysis (PCA) for dimensionality reduction and Plotly for interactive 3D customer segment visualization.",
+    "repo": "https://github.com/khushigiri/Retail_Customer_Segmentation",
+    "demo": "https://retail-customer-segmentation-khushi.streamlit.app/"
+},
+    {
+      "id": "salesforce",
+      "title": "Salesforce Mini Project",
+      "category": "Other",
+      "status": "Academic project",
+      "description": "A mini project completed as part of academic learning.",
+      "tags": [
+        "Salesforce"
+      ],
+      "featured": false,
+      "accent": "blue",
+      "detail": "Academic project details are pending verification.",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "id": "cinema-front",
+      "title": "Cinema Ticketing Frontend",
+      "category": "Frontend",
+      "status": "Practice project",
+      "description": "A frontend practice project exploring movie ticket browsing.",
+      "tags": [
+        "Frontend",
+        "Web Development"
+      ],
+      "featured": false,
+      "accent": "amber",
+      "detail": "A practice project inspired by cinema ticket booking workflows. Add verified implementation details and original screenshots when available.",
+      "repo": "",
+      "demo": ""
+    },
+    {
+    "id": "customer-intelligence",
+    "title": "Customer Intelligence System",
+    "category": "Machine Learning",
+    "status": "Completed",
+    "description": "An end-to-end machine learning application combining customer segmentation, churn prediction and interactive business insights.",
+    "tags": [
+        "Python",
+        "Scikit-learn",
+        "Streamlit",
+        "Pandas",
+        "NumPy",
+        "Plotly",
+        "Joblib"
+    ],
+    "featured": true,
+    "accent": "violet",
+    "detail": "Developed a customer intelligence system using K-Means clustering, Logistic Regression and Random Forest. The application includes customer segmentation, churn probability prediction, model comparison, automatic model selection and an interactive dashboard for business decision-making.",
+    "repo": "https://github.com/khushigiri/Customer_Intelligent_System",
+    "demo": "https://customer-intelligent-system.streamlit.app"
+}
+  ],
+  "education": [
+    {
+        "degree": "B.Tech — Information Technology",
+        "institution": "Aditya University",
+        "period": "2022 – 2026 · CGPA: 8.35/10"
+    },
+    {
+        "degree": "Senior Secondary — CBSE",
+        "institution": "DAV Kapil Dev Public School, Ranchi",
+        "period": "2021 – 2022 · 75.60%"
+    },
+    {
+        "degree": "Secondary — CBSE",
+        "institution": "Mother International School, Ranchi",
+        "period": "2019 – 2020 · 93.40%"
+    }
+],
+"certifications": [
+    "Introduction to Data Science — Cisco",
+    "Foundations: Data, Data, Everywhere — Google Coursera",
+    "Applied Machine Learning: Supervised Learning — LinkedIn Learning",
+    "Java Programming — Oracle Academy"
+],
+"achievements": [
+    "Secured offers from Tata Consultancy Services and Infosys.",
+    "Campus Ambassador — E-Cell, IIT Bombay",
+    "Campus Ambassador — Internshala",
+    "Completed internships in full-stack development, frontend development and machine learning."
+],
+  "articles": [
+    {
+      "title": "From Docker containers to Kubernetes deployments",
+      "topic": "DevOps",
+      "status": "Planned"
+    },
+    {
+      "title": "Designing REST APIs with Spring Boot",
+      "topic": "Backend",
+      "status": "Planned"
+    },
+    {
+      "title": "Angular and React: different tools, different responsibilities",
+      "topic": "Frontend",
+      "status": "Planned"
+    }
+  ]
+}

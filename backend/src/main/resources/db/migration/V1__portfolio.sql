@@ -1,0 +1,12 @@
+CREATE TABLE portfolio (
+    id INTEGER PRIMARY KEY CHECK (id = 1),
+    content JSONB NOT NULL,
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+CREATE TABLE contact_message (
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    name VARCHAR(120) NOT NULL,
+    email VARCHAR(254) NOT NULL,
+    message VARCHAR(3000) NOT NULL,
+    received_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);

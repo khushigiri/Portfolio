@@ -1,0 +1,9 @@
+.git
+.openai
+node_modules
+dist
+admin
+backend
+k8s
+.env
+*.zip
